@@ -9,6 +9,8 @@ deterministic functions representing different decision strategies:
   - randomWalk
   - generalAccumulator
 
+---
+
 ## Take-the-best
 
 `TTB` returns a two-choice decision based on the Take-The-Best model
@@ -30,6 +32,8 @@ choice <- TTB(stimA, stimB, s)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
+
+---
 
 ## TALLY
 
@@ -53,3 +57,5 @@ choice <- TALLY(stimA, stimB, s)
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
 | **ev** | **1** rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
+
+---
