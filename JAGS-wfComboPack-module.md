@@ -1,5 +1,3 @@
-# JAGS wfComboPack module
-
 The JAGS wfComboPack module is an extension for JAGS that implements 7
 deterministic functions representing different decision strategies:
 
