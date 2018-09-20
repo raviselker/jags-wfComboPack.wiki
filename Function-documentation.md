@@ -56,7 +56,7 @@ choice <- TALLY(stimA, stimB, s)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
-| **ev** | **1** rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
+| **ev** | rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
 
 ---
 
@@ -82,6 +82,6 @@ choice <- TALLYk(stimA, stimB, s, k)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
-| **ev** | **1** rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
+| **ev** | rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
 
 ---
