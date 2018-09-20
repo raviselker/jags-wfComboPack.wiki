@@ -1,7 +1,7 @@
 The JAGS wfComboPack module is an extension for JAGS that implements 7
 deterministic functions representing different decision strategies:
 
-  - [Take-the-best (TTB)](#take-the-best-(ttb))
+  - [Take-the-best (TTB)](#take-the-best)
   - TALLY
   - TALLYk
   - Weighted Additive (WADD)
@@ -9,7 +9,7 @@ deterministic functions representing different decision strategies:
   - randomWalk
   - generalAccumulator
 
-### Take-the-best (TTB)
+### Take-the-best
 
 `TTB` returns a two-choice decision based on the Take-The-Best model
 
