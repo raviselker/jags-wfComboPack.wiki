@@ -75,7 +75,7 @@ choice <- TALLYk(stimA, stimB, s, k)
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
 | **s** | the order of the validities in ascending order (index highest validity first, index lowest validity last) |
-| **k** | the number of cues to look at before a decision is made) |
+| **k** | the number of cues to look at before a decision is made |
 
 
 ##### Output
