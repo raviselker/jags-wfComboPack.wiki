@@ -1,5 +1,3 @@
-### Take-the-best (TTB)
-
 `TTB` returns a two-choice decision based on the Take-The-Best model
 
 #### Usage
