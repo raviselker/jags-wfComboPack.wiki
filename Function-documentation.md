@@ -17,9 +17,7 @@ deterministic functions representing different decision strategies:
 
 #### Usage
 ```R
-output <- TTB(stimA, stimB, s)
-choice <- output[1]
-ev <- output[2]
+choice <- TTB(stimA, stimB, s)
 ```
 
 #### Arguments
@@ -70,7 +68,9 @@ ev <- output[2]
 
 #### Usage
 ```R
-choice <- TALLYk(stimA, stimB, s, k)
+output <- TALLYk(stimA, stimB, s, k)
+choice <- output[1]
+ev <- output[2]
 ```
 
 #### Arguments
