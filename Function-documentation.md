@@ -6,14 +6,14 @@ deterministic functions representing different decision strategies:
   - [TALLYk](#tallyk)
   - [Weighted Additive](#weighted-additive)
   - [k-Reason](#k-reason)
-  - [Random Walk]
-  - [General Accumulator]
+  - [Random Walk](#random-walk)
+  - [General Accumulator](general-accumulator)
 
 ---
 
 ## Take-the-best
 
-`TTB` returns a two-choice decision based on the Take-The-Best model
+`TTB` returns a two-choice decision based on the Take-the-best model
 
 #### Usage
 ```R
@@ -79,7 +79,7 @@ ev <- output[2]
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
 | **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
-| **k** | a scalar defining the number of cues to look at before a decision is made |
+| **k** | a scalar defining the maximum number of cues to look at before a decision is made |
 
 
 ##### Output
@@ -92,7 +92,7 @@ ev <- output[2]
 
 ## Weighted Additive 
 
-`WADD` returns a a two-choice decision and the rate of evidence based on the WADD model
+`WADD` returns a a two-choice decision and the rate of evidence based on the Weighted Additive model
 
 #### Usage
 ```R
@@ -120,7 +120,7 @@ ev <- output[2]
 
 ## k-Reason
 
-`kReason` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence for stimulus A and B based on the WADD model
+`kReason` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence for stimulus A and B based on the k-Reason model
 
 #### Usage
 ```R
@@ -149,5 +149,36 @@ evB <- output[4]
 | **evA** | rate of evidence for *stimulus A* |
 | **evB** | rate of evidence for *stimulus B* |
 
+---
+
+## Random Walk
+
+`randomWalk` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence based on the Random Walk model
+
+#### Usage
+```R
+output <- randomWalk(stimA, stimB, v, s, k, bias, bound)
+choice <- output[1]
+nCues <- output[2]
+ev <- output[3]
+```
+
+#### Arguments
+|     |     |
+| --- | --- |
+| **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
+| **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
+| **v** | a vector defining the validities of the cues |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **k** | a scalar defining the maximum number of cues to look at before a decision is made |
+| **bias** | a scalar defining the bias towards either decision A or B |
+| **bound** | a scalar defining the decision bound |
+
+##### Output
+|     |     |
+| --- | --- |
+| **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
+| **nCues** | number of cues looked at before making the decision |
+| **ev** | rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
 
 ---
