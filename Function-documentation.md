@@ -144,7 +144,7 @@ evB <- output[4]
 ##### Output
 |     |     |
 | --- | --- |
-| **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
+| **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
 | **nCues** | number of cues looked at before making the decision |
 | **evA** | rate of evidence for *stimulus A* |
 | **evB** | rate of evidence for *stimulus B* |
