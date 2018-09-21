@@ -118,7 +118,7 @@ ev <- output[2]
 
 ---
 
-## kReason
+## k-Reason
 
 `kReason` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence for stimulus A and B based on the WADD model
 
