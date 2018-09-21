@@ -7,7 +7,7 @@ deterministic functions representing different decision strategies:
   - [Weighted Additive](#weighted-additive)
   - [k-Reason](#k-reason)
   - [Random Walk](#random-walk)
-  - [General Accumulator](general-accumulator)
+  - [General Accumulator](#general-accumulator)
 
 ---
 
