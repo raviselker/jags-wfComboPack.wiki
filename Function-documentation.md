@@ -25,7 +25,7 @@ choice <- TTB(stimA, stimB, s)
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
-| **s** | the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
 ##### Output
@@ -51,7 +51,7 @@ ev <- output[2]
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
-| **s** | the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
 ##### Output
@@ -78,8 +78,8 @@ ev <- output[2]
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
-| **s** | the order of the validities in ascending order (index highest validity first, index lowest validity last) |
-| **k** | the number of cues to look at before a decision is made |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **k** | a scalar defining the number of cues to look at before a decision is made |
 
 
 ##### Output
@@ -106,8 +106,8 @@ ev <- output[2]
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
 | **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
-| **v** | the validities of the cues |
-| **s** | the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **v** | a vector defining the validities of the cues |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
 ##### Output
@@ -115,5 +115,39 @@ ev <- output[2]
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
 | **ev** | rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
+
+---
+
+## kReason
+
+`kReason` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence for stimulus A and B based on the WADD model
+
+#### Usage
+```R
+output <- kReason(stimA, stimB, s, bound)
+choice <- output[1]
+nCues <- output[2]
+evA <- output[3]
+evB <- output[4]
+```
+
+#### Arguments
+|     |     |
+| --- | --- |
+| **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
+| **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **bound** | a scalar defining the decision bound |
+
+
+
+##### Output
+|     |     |
+| --- | --- |
+| **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
+| **nCues** | number of cues looked at before making the decision |
+| **evA** | rate of evidence for *stimulus A* |
+| **evB** | rate of evidence for *stimulus B* |
+
 
 ---
