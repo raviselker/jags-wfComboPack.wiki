@@ -4,7 +4,7 @@ deterministic functions representing different decision strategies:
   - [Take-the-best (TTB)](#take-the-best)
   - [TALLY](#tally)
   - [TALLYk](#tallyk)
-  - Weighted Additive (WADD)
+  - [Weighted Additive (WADD)](#weighted-additive)
   - kReason
   - randomWalk
   - generalAccumulator
