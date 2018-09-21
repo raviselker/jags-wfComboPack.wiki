@@ -20,7 +20,7 @@ deterministic functions representing different decision strategies:
 choice <- TTB(stimA, stimB, s)
 ```
 
-#### Arguments
+#### Arguments (3)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -28,7 +28,7 @@ choice <- TTB(stimA, stimB, s)
 | **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
-##### Output
+##### Output (1)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
@@ -46,7 +46,7 @@ choice <- output[1]
 ev <- output[2]
 ```
 
-#### Arguments
+#### Arguments (3)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -54,7 +54,7 @@ ev <- output[2]
 | **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
-##### Output
+##### Output (2)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
@@ -73,7 +73,7 @@ choice <- output[1]
 ev <- output[2]
 ```
 
-#### Arguments
+#### Arguments (4)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -82,7 +82,7 @@ ev <- output[2]
 | **k** | a scalar defining the maximum number of cues to look at before a decision is made |
 
 
-##### Output
+##### Output (2)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
@@ -101,7 +101,7 @@ choice <- output[1]
 ev <- output[2]
 ```
 
-#### Arguments
+#### Arguments (4)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -110,7 +110,7 @@ ev <- output[2]
 | **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
 
 
-##### Output
+##### Output (2)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen |
@@ -131,7 +131,7 @@ evA <- output[3]
 evB <- output[4]
 ```
 
-#### Arguments
+#### Arguments (4)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -141,7 +141,7 @@ evB <- output[4]
 
 
 
-##### Output
+##### Output (4)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
@@ -163,7 +163,7 @@ nCues <- output[2]
 ev <- output[3]
 ```
 
-#### Arguments
+#### Arguments (7)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -174,7 +174,7 @@ ev <- output[3]
 | **bias** | a scalar defining the bias towards either decision A or B |
 | **bound** | a scalar defining the decision bound |
 
-##### Output
+##### Output (3)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
@@ -196,7 +196,7 @@ evA <- output[3]
 evB <- output[4]
 ```
 
-#### Arguments
+#### Arguments (8)
 |     |     |
 | --- | --- |
 | **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
@@ -209,7 +209,7 @@ evB <- output[4]
 | **upper** | a scalar defining the upper decision bound for *stimulus A* |
 
 
-##### Output
+##### Output (4)
 |     |     |
 | --- | --- |
 | **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
