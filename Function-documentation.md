@@ -182,3 +182,39 @@ ev <- output[3]
 | **ev** | rate of evidence, where a positive value represents evidence for *stimulus A*, a negative value evidence for *stimulus B*, and a zero value equal evidence for both |
 
 ---
+
+## General Accumulator
+
+`generalAccumulator` returns a a two-choice decision, the number of cues needed to be checked to get to this decision, and the rate of evidence for stimulus A and B based on the General Accumulator model
+
+#### Usage
+```R
+output <- generalAccumulator(stimA, stimB, v, s, k, bias, lower, upper)
+choice <- output[1]
+nCues <- output[2]
+evA <- output[3]
+evB <- output[4]
+```
+
+#### Arguments
+|     |     |
+| --- | --- |
+| **stimA** | a vector that for a set of cues defines whether a cue is present for *stimulus A* yes (coded as **1**), or no (coded as **0**) |
+| **stimB** | a vector that for a set of cues defines whether a cue is present for *stimulus B* yes (coded as **1**), or no (coded as **0**) |
+| **v** | a vector defining the validities of the cues |
+| **s** | a vector defining the order of the validities in ascending order (index highest validity first, index lowest validity last) |
+| **k** | a scalar defining the maximum number of cues to look at before a decision is made |
+| **bias** | a scalar defining the bias towards either decision A or B |
+| **lower** | a scalar defining the lower decision bound for *stimulus B* |
+| **upper** | a scalar defining the upper decision bound for *stimulus A* |
+
+
+##### Output
+|     |     |
+| --- | --- |
+| **choice** | **1** if *stimulus A* is chosen, **0** if *stimulus B* is chosen, and **0.5** if neither is chosen or both are chosen at the same time |
+| **nCues** | number of cues looked at before making the decision |
+| **evA** | rate of evidence for *stimulus A* |
+| **evB** | rate of evidence for *stimulus B* |
+
+---
